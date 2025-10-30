@@ -1,0 +1,5 @@
+{
+  "name": "SA Local Deals Directory",
+  "description": "A directory for South Australian small businesses to showcase their offerings and specials. Includes an admin approval system and searchable categories.",
+  "requestFramePermissions": []
+}
